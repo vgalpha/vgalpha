@@ -11,7 +11,7 @@ This repo is the GitHub profile README for `vgalpha` (`README.md` is rendered on
 - CGPA 9.21. Semester I 10/10, "highest in college". Scholarship Semesters I-V.
 - Goal: full-time Software Engineer role (2027 graduate); also open to a 6-month SWE Intern role (Jan - Jun 2027) with PPO. Do not mention ML Engineer as the target.
 - Dates: Adobe Jun - Jul 2026, LinkedIn CoachIn Feb - Jul 2025, SheFi Feb - May 2025, GSSoC Jul - Sep 2025.
-- Incoming SDE Intern at slice (confirmed by user; goes in the README tagline).
+- Incoming SDE Intern at Slice (confirmed by user; goes in the README tagline).
 - Contact: LinkedIn, email and LeetCode only (no phone, no CodeChef/Codeforces).
 - Dropped on purpose: MNIST project.
 - Resume is never offered as a direct download; say to email or DM on LinkedIn.
